@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f8fc;
+  color: #26324a;
+  line-height: 1.7;
+}
+
+nav {
+  background: #101828;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav h2 {
+  color: #a78bfa;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #a78bfa;
+}
+
+.hero {
+  min-height: 75vh;
+  background: linear-gradient(135deg, #101828, #394b76);
+  color: white;
+  text-align: center;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  color: #c4b5fd;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  background: #a78bfa;
+  color: #101828;
+  padding: 12px 25px;
+  margin-top: 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 70px 10%;
+}
+
+section h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #101828;
+}
+
+#about p {
+  max-width: 850px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(16, 24, 40, 0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #6354b5;
+  margin-bottom: 10px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills span {
+  background: #e9e4ff;
+  color: #42318b;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+button {
+  background: #6354b5;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #101828;
+}
+
+#message {
+  margin-top: 10px;
+  color: #6354b5;
+  font-weight: bold;
+}
+
+footer {
+  background: #101828;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 80px 7%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  section {
+    padding: 45px 7%;
+  }
+}
